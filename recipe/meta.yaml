@@ -1,5 +1,5 @@
 {% set name = "sse-starlette" %}
-{% set version = "4.0.2" %}
+{% set version = "4.0.3" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 525f5965119cfe176966e305a54cd21ffe804df812e8d77263626c4e15859cc5
+  sha256: e5c1b6f43ff93c072b086902b8be604d94c74baa804901e2d0c8aac1adf751e4
 
 build:
   number: 0
